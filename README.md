@@ -50,8 +50,6 @@ This comprehensive list showcases the latest and greatest AI-powered development
 
 **[agenttrace](https://github.com/luoyuctl/agenttrace)** - A local-first TUI for inspecting AI coding agent sessions across Claude Code, Codex CLI, Gemini CLI, Aider, Cursor exports, Hermes, OpenCode, Kimi, and Copilot-style logs, surfacing cost, cache usage, failures, latency, anomalies, health gates, and diffs.
 
-**[Aider](https://aider.chat/)** - An open-source AI pair programming tool that works directly in your terminal, offering Git integration, multi-file editing, and natural language commands for code generation, debugging, refactoring, and automated commits.
-
 **[AI Code Convert](https://aicodeconvert.com/)** - A web-based tool for translating code between programming languages using AI.
 
 **[AI Code Playground](https://aicodeplayground.com/)** - A web-based tool for refactoring and improving code quality with AI assistance.
@@ -59,6 +57,8 @@ This comprehensive list showcases the latest and greatest AI-powered development
 **[AI Kernel Explorer](https://github.com/mathiscode/ai-kernel-explorer)** - A tool for understanding Linux kernel code with AI assistance.
 
 **[AI2SQL](https://www.ai2sql.io/)** - An AI-powered SQL query builder that converts natural language descriptions into SQL queries and offers optimization.
+
+**[Aider](https://aider.chat/)** - An open-source AI pair programming tool that works directly in your terminal, offering Git integration, multi-file editing, and natural language commands for code generation, debugging, refactoring, and automated commits.
 
 **[aiXcoder](https://www.aixcoder.com/en/#/)** - An intelligent programming assistant available as local or cloud-based service, offering predictive coding and extensions for various IDEs.
 
@@ -84,19 +84,19 @@ This comprehensive list showcases the latest and greatest AI-powered development
 
 **[Augment Code](https://www.augmentcode.com)** - An AI-powered developer platform for professional engineers and large codebases, with Auggie CLI for terminal-based coding, semantic codebase understanding, resumable sessions, sub-agents, and CI/CD integration.
 
-**[AutoRegex](https://www.autoregex.xyz/)** - A web tool that uses OpenAI's GPT-3 to produce regular expressions from plain English descriptions.
-
-**[Autonoma](https://getautonoma.com/)** - An agentic end-to-end testing platform that generates test plans, runs tests in real browsers and devices, and integrates with GitHub for PR-based QA.
-
 **[Autodoc](https://github.com/context-labs/autodoc)** - A tool for generating codebase documentation using large language models like OpenAI and Alpaca.
 
 **[Autohand AI](https://autohand.ai/?ref=terminaltrove)** - An adaptive continuous engineering platform for automating software development workflows with AI agents.
 
+**[Autonoma](https://getautonoma.com/)** - An agentic end-to-end testing platform that generates test plans, runs tests in real browsers and devices, and integrates with GitHub for PR-based QA.
+
+**[AutoRegex](https://www.autoregex.xyz/)** - A web tool that uses OpenAI's GPT-3 to produce regular expressions from plain English descriptions.
+
 **[Base44](https://base44.com/)** - An AI coding tool for building full-stack web applications and MVPs with complex integrations.
 
-**[Bito AI](https://bito.ai/)** - An AI assistant that integrates with IDEs and browsers to speed up development tasks, offering code generation, explanation, performance checks, security analysis, and more.
-
 **[BitBuilder](https://www.bitbuilder.ai/)** - A GitHub integration for generating pull requests directly from issues using AI.
+
+**[Bito AI](https://bito.ai/)** - An AI assistant that integrates with IDEs and browsers to speed up development tasks, offering code generation, explanation, performance checks, security analysis, and more.
 
 **[Blackbox AI](https://www.useblackbox.io/)** - An AI coding assistant available as a VS Code extension and web interface, offering autocomplete, chat, and links to online coding references.
 
@@ -112,9 +112,9 @@ This comprehensive list showcases the latest and greatest AI-powered development
 
 **[Buildkite](https://buildkite.com/)** - A build automation platform with AI-enhanced pipeline optimization features.
 
-**[BurnRate](https://getburnrate.io)** - Local-first AI coding cost analytics. Tracks Claude Code, Cursor, Codex, Copilot, Windsurf, Cline, and Aider. Cost breakdowns, 23 optimization rules, rate limit monitoring, provider comparison, and PDF reports.
-
 **[Buildt](https://www.buildt.ai/)** - A tool for natural language search across repositories (currently waitlisted).
+
+**[BurnRate](https://getburnrate.io)** - Local-first AI coding cost analytics. Tracks Claude Code, Cursor, Codex, Copilot, Windsurf, Cline, and Aider. Cost breakdowns, 23 optimization rules, rate limit monitoring, provider comparison, and PDF reports.
 
 **[Butterfish](https://butterfi.sh)** - A CLI tool that embeds ChatGPT directly into your shell for easy access and simple agentic capabilities.
 
@@ -141,6 +141,8 @@ This comprehensive list showcases the latest and greatest AI-powered development
 **[Co.dev](https://www.co.dev/)** - An AI-powered app development platform that helps build and deploy full-stack applications.
 
 **[Codacy](https://www.codacy.com/)** - An automated code quality and performance analysis platform that integrates with Git repositories.
+
+**[Code Review GPT](https://github.com/mattzcarey/code-review-gpt)** - An open-source tool for automated pull request reviews, available as a GitHub Action, GitLab CLI, or locally.
 
 **[Code to Flow](https://codetoflow.com)** - A tool to visualize, analyze, and understand code with interactive flowcharts generated by AI.
 
@@ -176,17 +178,15 @@ This comprehensive list showcases the latest and greatest AI-powered development
 
 **[CodeRabbit](https://coderabbit.ai/)** - An AI-powered code review platform that provides context-aware pull request reviews with intelligent feedback.
 
-**[Code Review GPT](https://github.com/mattzcarey/code-review-gpt)** - An open-source tool for automated pull request reviews, available as a GitHub Action, GitLab CLI, or locally.
-
 **[CodeSquire](https://codesquire.ai/)** - A Chrome extension that adds AI-powered autocomplete to Google Colab, BigQuery, and JupyterLab.
 
 **[CodeStory](https://codestory.ai/)** - An IDE (forked from VSCodium) with integrated chat, code explanations, auto-generated commits, and PR summaries.
 
-**[CodexAtlas](https://codedocumentation.app/)** - An automated code and API documentation tool that uses the latest AI models.
+**[CodeWP](https://codewp.ai/)** - AI tools specifically trained for WordPress developers, offering code generation for snippets and plugins.
 
 **[codex-profiles](https://github.com/Ducksss/codex-profiles)** - An open-source MIT Bash CLI helper for switching OpenAI Codex CLI/Desktop accounts using isolated `CODEX_HOME` profiles, with Homebrew install and no token copying.
 
-**[CodeWP](https://codewp.ai/)** - AI tools specifically trained for WordPress developers, offering code generation for snippets and plugins.
+**[CodexAtlas](https://codedocumentation.app/)** - An automated code and API documentation tool that uses the latest AI models.
 
 **[Command Code](https://commandcode.ai/)** - A CLI-based AI coding agent that learns a developer's coding style, supports multiple LLM providers, and can build features, fix bugs, write tests, refactor code, and generate commits or pull requests.
 
@@ -236,17 +236,17 @@ This comprehensive list showcases the latest and greatest AI-powered development
 
 **[Duckie](https://duckie.ai/)** - A web-based chat assistant designed for modifying GitHub repositories.
 
+**[e2b_Fragments](https://fragments.e2b.dev/)** - A platform for building and deploying AI-powered applications with sandboxed environments.
+
 **[EasyCode](https://www.easycode.ai/)** - A VS Code extension featuring GPT-4 powered chat for coding assistance.
 
 **[Editor.do](https://editor.do/)** - A leading AI-powered code editor.
 
-**[e2b_Fragments](https://fragments.e2b.dev/)** - A platform for building and deploying AI-powered applications with sandboxed environments.
-
 **[EntelligenceAI](https://entelligence.ai/pr)** - An AI-powered code review platform for GitHub and GitLab that learns and improves over time based on user comments.
 
-**[Exponent](https://www.exponent.run/)** - An AI pair programming platform featuring filesystem integration, advanced models, and specialized task support.
-
 **[Explain Code](https://explain.dev/)** - An AI-powered tool for code explanation and documentation, making complex code easier to understand.
+
+**[Exponent](https://www.exponent.run/)** - An AI pair programming platform featuring filesystem integration, advanced models, and specialized task support.
 
 **[Factory](https://www.factory.ai/)** - An AI-powered platform for code generation agents, including Droid CLI for terminal-based development workflows, codebase understanding, automation, and CI/CD integration.
 
@@ -274,6 +274,8 @@ This comprehensive list showcases the latest and greatest AI-powered development
 
 **[GitButler](https://gitbutler.com/)** - A Git client that allows for simultaneous branches on top of existing workflows, with AI assistance for generating conventional commit messages.
 
+**[GitFluence](https://www.gitfluence.com/)** - A web-based tool that uses AI to automatically generate Git commands from text descriptions.
+
 **[GitHub Copilot](https://github.com/features/copilot)** - Microsoft's flagship AI coding assistant powered by OpenAI, providing real-time code suggestions, chat, and pull request generation across popular IDEs.
 
 **[GitHub Copilot Agent Mode](https://github.blog/news-insights/product-news/github-copilot-the-agent-awakens/)** - An advanced feature of GitHub Copilot that enables autonomous execution of complex coding tasks, including error detection and self-healing.
@@ -285,8 +287,6 @@ This comprehensive list showcases the latest and greatest AI-powered development
 **[GitHub Copilot Workspace](https://githubnext.com/projects/copilot-workspace)** - An AI-enhanced development environment that streamlines the software development process by generating development plans and enabling integrated code execution from GitHub issues.
 
 **[GitHub Spark](https://githubnext.com/projects/github-spark/)** - A platform for creating micro applications through natural language with instant deployment and AI integration.
-
-**[GitFluence](https://www.gitfluence.com/)** - A web-based tool that uses AI to automatically generate Git commands from text descriptions.
 
 **[GitLab Code Suggestions](https://docs.gitlab.com/ee/user/project/repository/code_suggestions.html)** - AI-powered code suggestions integrated into GitLab.
 
@@ -308,8 +308,6 @@ This comprehensive list showcases the latest and greatest AI-powered development
 
 **[Goose](https://github.com/aaif-goose/goose)** - An open-source, extensible AI agent by Block/AAIF that runs locally as a CLI or desktop app, automating coding tasks with support for 100+ LLM providers and MCP extensions for GitHub, databases, and other services.
 
-**[Groq Code CLI](https://github.com/build-with-groq/groq-code-cli)** - An open-source, lightweight TypeScript CLI blueprint for building AI-powered coding agents with Groq's fast inference, slash commands, session memory, and customizable system prompts.
-
 **[GPT Engineer](https://github.com/gpt-engineer-org/gpt-engineer)** - An open-source CLI agent that aims to generate entire codebases from a high-level prompt, asking clarifying questions as needed.
 
 **[GPT Migrate](https://github.com/0xpayne/gpt-migrate)** - A CLI agent that can convert a full-stack application from one language or framework to another using GPT-4 with a large context window.
@@ -321,6 +319,8 @@ This comprehensive list showcases the latest and greatest AI-powered development
 **[Greptile](https://greptile.com/)** - A tool for natural language search across repositories and an AI code review bot for GitHub/GitLab.
 
 **[Grit](https://app.grit.io)** - A GitHub-integrated agent for automating maintenance tasks and other development work.
+
+**[Groq Code CLI](https://github.com/build-with-groq/groq-code-cli)** - An open-source, lightweight TypeScript CLI blueprint for building AI-powered coding agents with Groq's fast inference, slash commands, session memory, and customizable system prompts.
 
 **[Gru.ai](https://www.gru.ai/)** - An AI developer that can help solve technical problems and tackle daily coding tasks, such as building algorithms, debugging, and testing solutions.
 
@@ -414,9 +414,9 @@ This comprehensive list showcases the latest and greatest AI-powered development
 
 **[Nimbalyst](https://nimbalyst.com/)** - An agent management environment for Claude Code and Codex. Interactive visual editing. Parallel session management. 
 
-**[Nova](https://www.trynova.ai/)** - A CI bot that adds actions like summaries and tests to new pull requests.
-
 **[Northflank](https://northflank.com/)** - A platform for deploying and running applications and AI workloads, with support for isolated, ephemeral environments for executing code and agents.
+
+**[Nova](https://www.trynova.ai/)** - A CI bot that adds actions like summaries and tests to new pull requests.
 
 **[OctoMind](https://octomind.dev)** - An AI-powered platform for generating and maintaining browser-based end-to-end tests, integrated into CI/CD pipelines.
 
@@ -478,17 +478,15 @@ This comprehensive list showcases the latest and greatest AI-powered development
 
 **[Qodo AI](https://www.qodo.ai)** - A quality-focused generative AI coding platform (formerly Codium) with specialized agents for code generation, test coverage, and merge assistance.
 
-**[Qwen Code](https://github.com/QwenLM/qwen-code)** - An open-source terminal AI coding agent optimized for Qwen models, with multi-provider support, built-in tools, skills, sub-agents, and IDE integrations.
-
 **[Quack AI](https://www.quack-ai.com/)** - A VS Code extension for adhering to project coding guidelines and enforcing standards.
+
+**[Qwen Code](https://github.com/QwenLM/qwen-code)** - An open-source terminal AI coding agent optimized for Qwen models, with multi-provider support, built-in tools, skills, sub-agents, and IDE integrations.
 
 **[Rapidpages](https://www.rapidpages.io/)** - An open-source UI generator for rapid web interface creation.
 
 **[README-AI](https://github.com/eli64s/readme-ai)** - An automated README.md file generator powered by large language model APIs.
 
 **[Refact.ai](https://refact.ai/)** - An open-source AI coding assistant using the Qwen2.5-Coder model with Retrieval-Augmented Generation (RAG) for context-aware code completion and refactoring.
-
-**[Repowise](https://github.com/repowise-dev/repowise)** - An open-source codebase intelligence tool for AI coding agents that indexes repos into dependency graphs, git history, auto-generated docs, and architectural decisions via 7 MCP tools.
 
 **[Rendition Create](https://www.renditioncreate.com/)** - A browser-based tool for creating and iterating new UI components.
 
@@ -497,6 +495,8 @@ This comprehensive list showcases the latest and greatest AI-powered development
 **[Replit Agent](https://replit.com/ai)** - Replit's multi-agent system for building applications through natural language, featuring automated environment setup and deployment.
 
 **[Replit Ghostwriter](https://replit.com/ghostwriter)** - Replit's integrated AI coding assistant, offering code completion, generation, transformation, and explanation within the online IDE.
+
+**[Repowise](https://github.com/repowise-dev/repowise)** - An open-source codebase intelligence tool for AI coding agents that indexes repos into dependency graphs, git history, auto-generated docs, and architectural decisions via 7 MCP tools.
 
 **[Roo Code](https://github.com/RooVetGit/Roo-Code)** - A VS Code extension with natural language interaction, multi-provider support, and specialized coding modes.
 
@@ -528,9 +528,9 @@ This comprehensive list showcases the latest and greatest AI-powered development
 
 **[SonarQube](https://www.sonarqube.org/)** - A leading platform for continuous code quality and security analysis, with evolving AI-enhanced features.
 
-**[Sourcery](https://sourcery.ai/)** - An AI code reviewer and linter that suggests bug detection and quality improvements across over 30 languages.
-
 **[Sourcegraph Cody](https://sourcegraph.com/cody)** - An AI assistant with deep codebase understanding, offering chat, refactoring, and code generation with enterprise features.
+
+**[Sourcery](https://sourcery.ai/)** - An AI code reviewer and linter that suggests bug detection and quality improvements across over 30 languages.
 
 **[SQLAI.ai](https://www.sqlai.ai/)** - An AI tool for SQL query generation, optimization, and explanation, with the ability to train on database schemas.
 
@@ -542,11 +542,11 @@ This comprehensive list showcases the latest and greatest AI-powered development
 
 **[sudocode](https://sudocode.ai/)** - A web-based chat assistant for generating projects, similar to Code Interpreter.
 
+**[Supacodes](https://www.supacodes.com)** - An AI tool for automating GitHub code documentation.
+
 **[SuperAGI](https://superagi.com/)** - An open-source platform for building and managing LLM-based agents.
 
 **[Supermaven](https://supermaven.com/)** - A VS Code extension offering AI-powered autocomplete with a large 300,000-token context window.
-
-**[Supacodes](https://www.supacodes.com)** - An AI tool for automating GitHub code documentation.
 
 **[SWE-agent](https://github.com/SWE-agent/SWE-agent)** - A CLI agent from Princeton NLP that autonomously fixes GitHub issues and coding challenges using any LLM, featuring a specialized agent-computer interface and support for SWE-bench benchmarking.
 
@@ -576,9 +576,9 @@ This comprehensive list showcases the latest and greatest AI-powered development
 
 **[Traceloop](https://traceloop.com/)** - A tool that uses OpenTelemetry tracing data with generative AI to improve system reliability.
 
-**[Trag](https://usetrag.com/)** - An AI-powered code review tool with customizable patterns and pre-defined instructions.
-
 **[Trae](https://www.trae.ai/)** - ByteDance's AI-powered IDE with GPT-4 and Claude integration, featuring Builder and Chat modes.
+
+**[Trag](https://usetrag.com/)** - An AI-powered code review tool with customizable patterns and pre-defined instructions.
 
 **[Traycer](https://traycer.ai)** - A VS Code extension for intelligent code change management with real-time analysis and automated reviews.
 
